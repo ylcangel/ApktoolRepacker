@@ -1,0 +1,2 @@
+# ApktoolRepacker
+ApktoolRepacker完全基于Apktool 3.0.2分支构建，在尽量不影响源代码和原功能的基础上添加了一些功能，完成重打包过程中插入hook签名、包名、source路径的功能
