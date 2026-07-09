@@ -81,7 +81,7 @@ public class RepackerHelper {
         mNewSourceDir = mConfig.getReapckerSourceDir();
 
         mOriginalDexCount = 0;
-        mMaxDexIndex = 2;
+        mMaxDexIndex = 1;
         mBaseDir = mApkInfo.getApkFile().getAbsoluteFile().getParentFile().getParentFile();
 
         if (mConfig.isReapckerEnabled()) {
@@ -151,6 +151,7 @@ public class RepackerHelper {
                     }
                 }
             }
+
             mMaxDexIndex++; // Increment max index to get the next available index for new dex files
             Log.d(TAG, "Max dex count index: " + mMaxDexIndex);
         } catch (DirectoryException ex) {
